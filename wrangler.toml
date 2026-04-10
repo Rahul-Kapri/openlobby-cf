@@ -1,0 +1,21 @@
+name = "openlobby-api"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+account_id = "e981110fd62f7664e99da1ba1a4327d6"
+
+[[durable_objects.bindings]]
+name = "CHAT_ROOM"
+class_name = "ChatRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatRoom"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "openlobby-db"
+database_id = "e6d305bf-b5b0-453c-b5bb-50493db6080d"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "openlobby-media"
